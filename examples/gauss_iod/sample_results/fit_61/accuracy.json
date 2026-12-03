@@ -1,0 +1,84 @@
+{
+  "pipeline": "Our Gauss IOD -> real GRSS FitSimulation.filter_lsq -> native GRSS prediction -> held-out JPL",
+  "integration": {
+    "fixed_step_days": null,
+    "adaptive_tolerance": 1e-13,
+    "predictor_corrector_tolerance": 1e-16
+  },
+  "de_kernel": 440,
+  "fit_epoch": "gauss",
+  "fit_dates": [
+    "2026-01-01",
+    "2026-03-02"
+  ],
+  "held_out_dates": [
+    "2026-03-03",
+    "2026-07-09"
+  ],
+  "observation_model": "Noise-free geometric Earth-center angles from cached JPL vectors; geometric adapter; no light-time/apparent corrections",
+  "derivative_model": "Analytic geometric-angle derivatives composed with native GRSS state transition matrices",
+  "convergence": "Minimum four corrections, then the GRSS convergence test; uniform nominal weights",
+  "numerical_caution": "At sub-km precision, Eros final errors changed by about 25 m in the tighter fit-tolerance check; do not interpret decimal metres as significant",
+  "weights": "Uniform 1 arcsec weights; not a claim of actual observational uncertainty",
+  "no_truth_state_in_fit": true,
+  "fitter_source": "grss/fit/fit_simulation.py",
+  "fitter_source_sha256": "4cc0058ae25e19c4d46626b969d3d4fbd8f61ada8c06c8ea2de81b282314fc59",
+  "metrics": [
+    {
+      "object": "Eros",
+      "converged": true,
+      "iterations": 4,
+      "fit_directions": 61,
+      "fit_angular_rms_arcsec": 3.292697565279606e-08,
+      "initial_fit_angular_rms_arcsec": 2.22185781116669,
+      "before_day_180_error_km": 170821.38609079528,
+      "day_180_error_km": 0.02415269942323742,
+      "mean_held_out_error_km": 0.013853394870884985,
+      "max_held_out_error_km": 0.02415269942323742,
+      "held_out_samples": 129,
+      "exact_start_control_day_180_error_km": 0.0066521843973858475
+    },
+    {
+      "object": "Ceres",
+      "converged": true,
+      "iterations": 4,
+      "fit_directions": 61,
+      "fit_angular_rms_arcsec": 7.090165538486138e-09,
+      "initial_fit_angular_rms_arcsec": 0.09286045023983333,
+      "before_day_180_error_km": 13962.096106465642,
+      "day_180_error_km": 0.06211501361432506,
+      "mean_held_out_error_km": 0.03380472614517054,
+      "max_held_out_error_km": 0.06211501361432506,
+      "held_out_samples": 129,
+      "exact_start_control_day_180_error_km": 0.047565331487555935
+    },
+    {
+      "object": "Pallas",
+      "converged": true,
+      "iterations": 4,
+      "fit_directions": 61,
+      "fit_angular_rms_arcsec": 1.4548615466522168e-09,
+      "initial_fit_angular_rms_arcsec": 0.08701350754811807,
+      "before_day_180_error_km": 30060.49049161517,
+      "day_180_error_km": 0.009593398106263409,
+      "mean_held_out_error_km": 0.005367761285783107,
+      "max_held_out_error_km": 0.009593398106263409,
+      "held_out_samples": 129,
+      "exact_start_control_day_180_error_km": 0.007175074137572212
+    },
+    {
+      "object": "Vesta",
+      "converged": true,
+      "iterations": 4,
+      "fit_directions": 61,
+      "fit_angular_rms_arcsec": 2.395400581935755e-09,
+      "initial_fit_angular_rms_arcsec": 0.28307145952698143,
+      "before_day_180_error_km": 97273.98504179495,
+      "day_180_error_km": 0.009796913649015023,
+      "mean_held_out_error_km": 0.009168426411560494,
+      "max_held_out_error_km": 0.009796913649015023,
+      "held_out_samples": 129,
+      "exact_start_control_day_180_error_km": 0.020478763371734522
+    }
+  ]
+}

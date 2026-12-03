@@ -1,0 +1,30 @@
+[
+  {
+    "object": "Eros",
+    "nominal_endpoint_m": 24.152699423237422,
+    "tighter_endpoint_m": 29.267925996353245,
+    "tolerance_change_m": 5.115226573115826,
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true
+  },
+  {
+    "object": "Ceres",
+    "nominal_endpoint_m": 62.11501361432506,
+    "tighter_endpoint_m": 62.18757113632201,
+    "tolerance_change_m": 0.07255752199695348,
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true
+  },
+  {
+    "object": "Pallas",
+    "nominal_endpoint_m": 9.59339810626341,
+    "tighter_endpoint_m": 9.855975939727161,
+    "tolerance_change_m": 0.2625778334637511,
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true
+  },
+  {
+    "object": "Vesta",
+    "nominal_endpoint_m": 9.796913649015023,
+    "tighter_endpoint_m": 10.575281695975034,
+    "tolerance_change_m": 0.778368046960012,
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true
+  }
+]
