@@ -1,0 +1,54 @@
+[
+  {
+    "object": "Eros",
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true,
+    "analytic_vs_finite_difference_relative_errors": [
+      1.4815012564210743e-08,
+      1.0721639112326186e-08,
+      1.114035902560379e-08,
+      8.576961475259004e-08,
+      6.985395936147337e-08,
+      6.349789511357877e-08
+    ],
+    "actual_filter_lsq_inherited": true
+  },
+  {
+    "object": "Ceres",
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true,
+    "analytic_vs_finite_difference_relative_errors": [
+      1.2567332575691892e-07,
+      4.204827213407274e-08,
+      2.7639900434433586e-08,
+      9.748668821486269e-07,
+      2.2877273671256245e-07,
+      2.2143310472371827e-07
+    ],
+    "actual_filter_lsq_inherited": true
+  },
+  {
+    "object": "Pallas",
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true,
+    "analytic_vs_finite_difference_relative_errors": [
+      3.136629207958439e-07,
+      1.9633127108132447e-07,
+      1.4793843337032963e-07,
+      2.26943597753557e-06,
+      8.872751569960507e-07,
+      7.388200978483844e-07
+    ],
+    "actual_filter_lsq_inherited": true
+  },
+  {
+    "object": "Vesta",
+    "held_out_truth_mutation_leaves_fit_inputs_identical": true,
+    "analytic_vs_finite_difference_relative_errors": [
+      1.0267992100928612e-07,
+      1.840604840252428e-07,
+      1.0580619734890963e-07,
+      9.023972929335073e-07,
+      1.165589979669177e-06,
+      5.838613339162101e-07
+    ],
+    "actual_filter_lsq_inherited": true
+  }
+]
